@@ -1,12 +1,17 @@
+
 module dff(
-    input logic din,
-    input logic clk,
-    input logic rst,
+    input  logic din,
+    input  logic clk,
+    input  logic rst,
     output logic dout
 );
 
-    always @(posedge clk or rst)begin
-        if(rst)dout<=0;
-        else dout<=din;
+    // Active-low asynchronous reset
+    always @(posedge clk or negedge rst) begin
+        if (!rst)
+            dout <= 1'b0;
+        else
+            dout <= din;
     end
+
 endmodule

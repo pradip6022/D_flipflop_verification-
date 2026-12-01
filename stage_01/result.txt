@@ -1,0 +1,25 @@
+TOOL:	xrun	25.03-s001: Started on Dec 01, 2026 at 11:28:55 EST
+xrun: 25.03-s001: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+	Top level design units:
+		tb
+Loading snapshot worklib.tb:sv .................... Done
+xcelium> source /xcelium25.03/tools/xcelium/files/xmsimrc
+xcelium> run
+time: 0 clk: 0 in: 0 out: x
+time: 5 clk: 1 in: 0 out: 0
+time: 10 clk: 0 in: 0 out: 0
+time: 15 clk: 1 in: 1 out: 1
+time: 20 clk: 0 in: 1 out: 1
+time: 25 clk: 1 in: 1 out: 1
+time: 30 clk: 0 in: 1 out: 1
+time: 35 clk: 1 in: 0 out: 0
+time: 40 clk: 0 in: 0 out: 0
+time: 45 clk: 1 in: 1 out: 1
+time: 50 clk: 0 in: 1 out: 1
+time: 55 clk: 1 in: 0 out: 0
+time: 60 clk: 0 in: 0 out: 0
+Simulation complete via $finish(1) at time 65 NS + 0
+./testbench.sv:24     #10 $finish;
+xcelium> exit
+TOOL:	xrun	25.03-s001: Exiting on Dec 01, 2026 at 11:28:57 EST  (total: 00:00:02)
+Done

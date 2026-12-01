@@ -1,0 +1,25 @@
+/*TOOL:	xrun	25.03-s001: Started on Oct 28, 2026 at 14:27:08 EDT
+xrun: 25.03-s001: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+	Top level design units:
+		$unit_0x67f934e9
+		tb
+Loading snapshot worklib.tb:sv .................... Done
+SVSEED default: 1
+xcelium> source /xcelium25.03/tools/xcelium/files/xmsimrc
+xcelium> run
+[12] gen: din=0 
+[20] gen: din=0 
+[30] gen: din=0 
+[40] gen: din=0 
+[50] gen: din=1 
+[60] gen: din=1 
+[70] gen: din=1 
+[80] gen: din=0 
+[90] gen: din=0 
+[100] gen: din=0 
+RESULT: 14 passed, 0 failed
+TEST PASSED
+Simulation complete via $finish(1) at time 150 NS + 0
+./testbench.sv:73         $finish;
+xcelium> exit
+TOOL:	xrun	25.03*/

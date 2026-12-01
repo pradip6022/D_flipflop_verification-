@@ -1,0 +1,15 @@
+[2026-12-01 16:18:26 UTC] xrun -Q -unbuffered '-timescale' '1ns/1ns' '-sysv' '-access' '+rw' design.sv testbench.sv  
+TOOL:	xrun	25.03-s001: Started on Dec 01, 2026 at 11:18:26 EST
+xrun: 25.03-s001: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+	Top level design units:
+		tb
+Loading snapshot worklib.tb:sv .................... Done
+xcelium> source /xcelium25.03/tools/xcelium/files/xmsimrc
+xcelium> run
+RESULT: 14 passed, 0 failed
+TEST PASSED
+Simulation complete via $finish(1) at time 170 NS + 0
+./testbench.sv:58         #30 $finish;
+xcelium> exit
+TOOL:	xrun	25.03-s001: Exiting on Dec 01, 2026 at 11:18:27 EST  (total: 00:00:01)
+Done
